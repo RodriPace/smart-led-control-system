@@ -130,7 +130,7 @@ again resynchronised the mode.
 In a future version, we would automatically synchronise the dashboard
 switch with Arduino after a restart.
 
-### Sources and tools
+### Sources and tools.
 
 - Arduino IDE
 - Node-RED and FlowFuse Dashboard
