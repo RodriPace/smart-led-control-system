@@ -134,5 +134,5 @@ switch with Arduino after a restart.
 
 - Arduino IDE
 - Node-RED and FlowFuse Dashboard
-- GitHub
+- GitHu
 - ChatGPT, used for guidance, troubleshooting and documentation
